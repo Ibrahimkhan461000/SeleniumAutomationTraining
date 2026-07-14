@@ -1,0 +1,20 @@
+package SeleniumDemos;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class readUrl {
+
+    public static void main(String[] args) {
+
+        WebDriver driver = new ChromeDriver();
+        driver.manage().window().maximize();
+
+        driver.get("https://www.selenium.dev/");
+
+        String current_url = driver.getCurrentUrl();
+        System.out.println("Url is: " + current_url);
+
+        driver.quit();
+    }
+}
