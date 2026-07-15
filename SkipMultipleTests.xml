@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name = "Google Tests">
+    <test name = "Skip Single Test">
+        <classes>
+            <class name = "TestNgDemos.GoogleAssignment">
+                <methods>
+                    <exclude name = "storeTest"/>
+                    <exclude name = "searchTest"/>
+                    <exclude name = "termsTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

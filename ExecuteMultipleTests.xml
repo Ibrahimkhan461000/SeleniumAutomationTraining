@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name = "Google Tests">
+    <test name = "Execute Multiple Tests">
+        <classes>
+            <class name = "TestNgDemos.GoogleAssignment">
+                <methods>
+                    <include name = "imageTest"></include>
+                    <include name = "searchTest"/>
+                    <include name="termsTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
