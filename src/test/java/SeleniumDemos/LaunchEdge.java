@@ -3,7 +3,7 @@ package SeleniumDemos;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.edge.EdgeDriver;
 
-public class launchEdge {
+public class LaunchEdge {
 
     public static void main(String[] args) {
 

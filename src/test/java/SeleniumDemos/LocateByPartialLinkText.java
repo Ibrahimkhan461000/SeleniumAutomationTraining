@@ -1,19 +1,22 @@
 package SeleniumDemos;
 
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 
-public class readUrl {
+public class LocateByPartialLinkText {
 
     public static void main(String[] args) {
 
         WebDriver driver = new ChromeDriver();
         driver.manage().window().maximize();
 
-        driver.get("https://www.selenium.dev/");
+        driver.get("https://www.google.com");
 
-        String current_url = driver.getCurrentUrl();
-        System.out.println("Url is: " + current_url);
+        driver.findElement(By.partialLinkText("Ad")).click();
+
+        String title = driver.getTitle();
+        System.out.println("Title is: " + title);
 
         driver.quit();
     }

@@ -1,22 +1,19 @@
 package SeleniumDemos;
 
-import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 
-public class locateByLinkText {
+public class ReadUrl {
 
     public static void main(String[] args) {
 
         WebDriver driver = new ChromeDriver();
         driver.manage().window().maximize();
 
-        driver.get("https://www.google.com");
+        driver.get("https://www.selenium.dev/");
 
-        driver.findElement(By.linkText("About")).click();
-
-        String title = driver.getTitle();
-        System.out.println("Title is: " + title);
+        String current_url = driver.getCurrentUrl();
+        System.out.println("Url is: " + current_url);
 
         driver.quit();
     }
